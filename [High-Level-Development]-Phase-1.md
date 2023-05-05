@@ -4,7 +4,7 @@ Phase 1 is the mechanics we need to accomplish before further developing and add
 
 ## Mechanics
 0. Ship Creation Mechanic
-> -
+> - Tile-based square ship, with triangle wedges
 1. Piloting
 > - WASD (PC) / Virtual Left JoyStick (Mobile)
 > - Movement capabilities of the ship are based on thrusters attached.
