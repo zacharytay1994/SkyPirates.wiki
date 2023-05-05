@@ -11,6 +11,7 @@ Phase 1 is the mechanics we need to accomplish before further developing and add
 0. Ship Creation Mechanic
 > - Tile-based square ship, with triangle wedges, e.g. Growtopia
 >> ![growtopiaship](https://user-images.githubusercontent.com/33541518/236399602-6f600fa5-051f-4899-a427-e6dbaa1c43ca.png)
+>> ![spaceship](https://user-images.githubusercontent.com/33541518/236405479-b79e3b57-7535-40d2-887e-1aa53982bc9a.png)
 1. Piloting
 > - WASD (PC) / Virtual Left JoyStick (Mobile)
 > - Movement capabilities of the ship are based on thrusters attached.
