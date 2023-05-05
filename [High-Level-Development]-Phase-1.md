@@ -2,6 +2,11 @@
 
 Phase 1 is the mechanics we need to accomplish before further developing and adding more mechanics to the game.
 
+## Contraints
+### World Size
+- Player 1x1 tile
+- Blocks 1x1 tile
+
 ## Mechanics
 0. Ship Creation Mechanic
 > - Tile-based square ship, with triangle wedges, e.g. Growtopia
