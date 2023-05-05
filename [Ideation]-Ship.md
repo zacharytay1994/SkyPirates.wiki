@@ -49,6 +49,6 @@ Pros:
 
 ## Building Bay
 
-Have a port kind of thing that the player can use to customize the ship.
+A port where players can use to customize the ship.
 
 
