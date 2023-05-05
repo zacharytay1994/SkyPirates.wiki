@@ -1,1 +1,3 @@
-Welcome to the SkyPirates wiki!
+# General Idea
+- Exploration Gathering
+- Ship Creation/Customization
