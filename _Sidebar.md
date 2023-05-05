@@ -1,3 +1,3 @@
 # Overview
-## What is Sky Pirates?
+[What is SkyPirates?](https://github.com/zacharytay1994/SkyPirates/wiki/What-is-SkyPirates%3F)
 # Mechanics
