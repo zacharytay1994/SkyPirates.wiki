@@ -46,3 +46,9 @@ Pros:
 > Powers exterior buildings, i.e. guns, thrusters etc.
 2. Radar
 > Detects enemies, items, gives more information about the world.
+
+## Building Bay
+
+Have a port kind of thing that the player can use to customize the ship.
+
+
