@@ -20,6 +20,12 @@ Cons:
 >> 2. Game Pauses/Slows down, zoom in manage, zoom out continue
 
 ![shipcreationcustomization](https://user-images.githubusercontent.com/33541518/236390607-69730fbc-6b6e-4df5-9c5d-ddfe719ce38c.jpg)
+
+## Sea of Thieves
+
+Pros:
+
+
 ![sea-of-thieves](https://user-images.githubusercontent.com/33541518/236390719-d72e6666-2067-4d14-90e3-210d8322dde0.jpg)
 
 # Ship Building
